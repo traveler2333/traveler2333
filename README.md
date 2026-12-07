@@ -14,8 +14,3 @@ Hi there! I'm Traveler, a computer science student at Tsinghua University explor
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png"></code>
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
 
-📈 **Github Stats:**
-
-
-
-![亮色](https://raw.githubusercontent.com/traveler2333/traveler2333/output/github-contribution-grid-snake.svg)
